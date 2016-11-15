@@ -2,7 +2,7 @@ Welcome to the R-A-Y wiki!
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/2016/xhtml">
 <head>
   <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
   <title>General Information -- Rommel Rivera</title>
@@ -23,6 +23,7 @@ Welcome to the R-A-Y wiki!
       <li class=""><a href="Home_Welcome_.html">Home</a></li>
       <li class="current"><a href="About_General_Information.html">About</a></li>
       <li class=""><a href="Contact_Contact_Details.html">Contact</a></li>
+      <li class=""><a href="Gallery.html">Gallery</a></li>
     </ul>
     <div class="clear"></div>
   </div>
@@ -32,8 +33,8 @@ Welcome to the R-A-Y wiki!
     <div id="page_content">
         <div class="section " id="page_section_1">
   <div class="section_content">
-        <p>I'm not currently looking for new design work, but I'm available for speaking gigs and similar engagements.  If you have any questions please don't hesitate to contact me!</p>
-<p>Please only use phone contact for urgent inquiries.  Otherwise twitter and email are the best way to reach me</p>
+        <p>I'm currently booking new design work, but for availability choose your gigs or similar!</p>
+<p>Projects 2016</p>
   </div>
 </div>
 

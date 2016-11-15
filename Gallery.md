@@ -29,7 +29,7 @@ Welcome to the R-A-Y wiki!
   </div>
   <div id="content">
     <a name="skip_navigation"></a>
-    <h2>General Information</h2>
+    <h2>Gallery</h2>
     <div id="page_content">
         <div class="section " id="page_section_1">
   <div class="section_content">
@@ -47,7 +47,7 @@ Welcome to the R-A-Y wiki!
     <ul id="page_list">
         <li id="page_5713" class="page current">
           <a class="page_url" href="About_General_Information.html">
-            <span class="name">General Information</span>
+            <span class="name">Gallery </span>
           </a>
         </li>
     </ul>

@@ -31,7 +31,7 @@
     <div id="page_content">
         <div class="section " id="page_section_1">
   <div class="section_content">
-        <p>rommelr@example.com.com</p>
+        <p>rommelr@example.com</p>
   </div>
 </div>
 

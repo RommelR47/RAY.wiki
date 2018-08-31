@@ -4,7 +4,7 @@
 **Go Social**
 
 Facebook
-Twitter
+[Rommel on Twitter](https://twitter.com/RommelR11)
 YouTube
 LinkedIn
 Rss

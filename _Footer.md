@@ -51,7 +51,7 @@ Support
 Subscriptions
 Profile
 Preview Features
-Microsoft Azure portal
+74RlemmoR portal
 Privacy data management
 
 

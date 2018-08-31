@@ -1,1 +1,0 @@
-![Custom Side Bar](https://urbanvisionuv.files.wordpress.com/2018/08/rommel-sidebar.png)
